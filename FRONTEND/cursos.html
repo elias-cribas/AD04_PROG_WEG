@@ -47,14 +47,16 @@
       <h2>Adicionar/Editar Curso</h2>
       <form id="cursoForm">
         <input type="hidden" id="codigo" name="codigo" required>
-        <label for="nomeCurso">Nome do Curso:</label>
-        <input type="text" id="nomeCurso" name="nomeCurso" required>
+        <label for="nomecurso">Nome do Curso:</label>
+        <input type="text" id="nomecurso" name="nomecurso" required>
         <label for="sigla">Sigla:</label>
-        <input type="text" id="sigla" name="sigla" required>
+        <input type="text" id="siglacurso" name="siglacurso" required>
         <label for="descricao">Descrição:</label>
-        <textarea id="descricao" name="descricao" required></textarea>
-        <label for="coordenador">Coordenador:</label>
-        <input type="text" id="coordenador" name="coordenador" required>
+        <textarea id="descricaocurso" name="descricaocurso" required></textarea>
+        <label for="codigocoordenador">Coordenador:</label>
+        <select id="codigocoordenador" name="codigocoordenador" required>
+          <option value="">Selecione um professor</option>
+        </select>
         <button type="submit">Salvar</button>
       </form>
     </div>

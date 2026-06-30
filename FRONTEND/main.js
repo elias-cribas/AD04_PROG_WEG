@@ -5,8 +5,8 @@ document.addEventListener("DOMContentLoaded", (e) => {
     .then(dados => {
         console.log(dados)
         sobre.innerHTML = `
-            <p>Desenvolvido por ${dados.autor}, em ${dados.data}.</p>
-            <p>Contatos: ${dados.contatos[0]}</p>
-        `
+            <p style="text-align: center;">Desenvolvido por ${dados.autor}, em ${dados.data}.</p>
+            <p style="text-align: center;">Contatos: ${dados.contatos[0]}</p>
+        ` 
     })
 })
